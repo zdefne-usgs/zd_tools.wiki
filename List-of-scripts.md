@@ -1,5 +1,5 @@
 ###### near.m
-Find indices of nearest point (spatial or temporal).  
+Find indices of the nearest point (spatial or temporal).  
 ###### plot_uv.m
 Quiver plot for vector fields in ROMS and COAWST.
 ###### usa.m
