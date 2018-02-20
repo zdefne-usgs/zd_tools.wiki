@@ -1,4 +1,8 @@
-* near: Find indices of nearest point (spatial or temporal).
-* plo_uv: Quiver plot for vector fields in ROMS and COAWST.
-* usa: Set colormap for a figure from blue to white to red.
-* uv_rho: Interpolate velocities form u and v points to rho points.
+### near.m
+Find indices of nearest point (spatial or temporal).
+### plot_uv.m
+Quiver plot for vector fields in ROMS and COAWST.
+### usa.m
+Set colormap for a figure from blue to white to red.
+### uv_rho.m
+Interpolate velocities form u and v points to rho points.
