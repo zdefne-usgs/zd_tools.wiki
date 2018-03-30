@@ -7,6 +7,6 @@ Set colormap for a figure from blue to white to red.
 ###### uv_rho.m
 Interpolate velocities form u and v points to rho points.
 
-!!Folders
+### Folders
 ###### /nansuite
 For statistics with NAN (by Jan Gläscher)
