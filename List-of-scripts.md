@@ -6,6 +6,8 @@ Quiver plot for vector fields in ROMS and COAWST.
 Set colormap for a figure from blue to white to red.
 ###### uv_rho.m
 Interpolate velocities form u and v points to rho points.
+###### plotleft.m, plotright.m, plotmid.m, plotmax.m, plotmid.m, plottop.m, plotwide.m
+Change aspect ratio and location of figures plotted on screen
 
 ### Folders
 ###### /nansuite
