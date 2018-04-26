@@ -10,3 +10,5 @@ Interpolate velocities form u and v points to rho points.
 ### Folders
 ###### /nansuite
 For statistics with NAN (by Jan Gläscher)
+###### /ncw
+NetCDF viewer to plot from 1-D, 2-D, 3-D and 4-D arrays
