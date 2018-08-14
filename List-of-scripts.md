@@ -1,7 +1,11 @@
 ###### near.m
 Find indices of the nearest point (spatial or temporal).  
 ###### plot_uv.m
-Quiver plot for vector fields in ROMS and COAWST.
+Quiver plot a map of vector fields in a layer of ROMS/COAWST.
+###### plot_uvc.m
+Quiver plot a map of vector fields and velocity magnitude in a layer ROMS/COAWST.
+###### plot_uvcm.m
+Quiver plot a map of vector fields and velocity magnitude at a given depth of ROM/COAWST.
 ###### usa.m
 Set colormap for a figure from blue to white to red.
 ###### uv_rho.m
